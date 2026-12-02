@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Sou formado em Engenharia de Software pela *FIAP*, onde tive contato com diversas ferramentas, linguagens e tecnologias de desenvolvimento.
+Sou formado em Engenharia de Software pela **FIAP**, onde tive contato com diversas ferramentas, linguagens e tecnologias de desenvolvimento.
 
 Tenho especial interesse pelo desenvolvimento backend, principalmente pela linguagem Java e pelos conceitos de programação orientada a objetos.
 
